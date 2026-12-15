@@ -7,7 +7,7 @@
         }
     },
     "smaug": {
-        "highest_build": 2596,
+        "highest_build": 2597,
         "tests": {
             "git-annex": "passing"
         }
